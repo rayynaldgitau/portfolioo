@@ -367,7 +367,7 @@ function initCopyEmail() {
 }
 
 /**
- * Controls lazy-loaded Folderly preview video playback (hover on desktop,
+ * Controls lazy-loaded Foldy preview video playback (hover on desktop,
  * scroll/tap on mobile, poster-only under reduced motion) and detail modal.
  * @returns {void}
  */
@@ -393,7 +393,7 @@ function initFolderlyShowcase() {
     function syncToggleUI(isPlaying) {
         if (!previewToggle) return;
         previewToggle.setAttribute('aria-pressed', String(isPlaying));
-        previewToggle.setAttribute('aria-label', isPlaying ? 'Pause Folderly preview video' : 'Play Folderly preview video');
+        previewToggle.setAttribute('aria-label', isPlaying ? 'Pause Foldy preview video' : 'Play Foldy preview video');
         const playIcon = previewToggle.querySelector('.icon-play');
         const pauseIcon = previewToggle.querySelector('.icon-pause');
         if (playIcon && pauseIcon) {
